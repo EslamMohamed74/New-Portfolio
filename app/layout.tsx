@@ -1,17 +1,27 @@
 import { Inter } from "next/font/google";
+import type { Metadata } from "next";
 import { Toaster } from "react-hot-toast";
+import { Analytics } from "@vercel/analytics/next";
 import ThemeContextProvider from "@/context/theme-context";
 import ActiveSectionContextProvider from "@/context/active-section-context";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import ThemeSwitch from "@/components/themeSwitch";
+import { getYearsOfExperience } from "@/lib/experience";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
-export const metadata = {
-  title: "Eslam | Personal Portfolio",
-  description: "Eslam is a front-end developer with 4 years of experience.",
+const title = "Eslam Mohamed | Senior Front-End Developer";
+const description = `Senior front-end developer with ${getYearsOfExperience()} years of experience building dashboards and real-time web apps with React, Next.js and TypeScript.`;
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://eslam-mo-hussein.vercel.app"),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: { title, description, url: "/", type: "website" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({
@@ -36,6 +46,8 @@ export default function RootLayout({
             <ThemeSwitch />
           </ActiveSectionContextProvider>
         </ThemeContextProvider>
+        {/* Visitor numbers show in the Vercel dashboard, under Analytics */}
+        <Analytics />
       </body>
     </html>
   );
