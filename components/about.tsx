@@ -23,16 +23,17 @@ export default function About() {
         <span className="font-medium">Computer Science</span>, I decided to
         focus on my passion for technology by diving into{" "}
         <span className="font-medium">
-          front-end and mobile development(cross platform)
+          front-end and cross-platform mobile development
         </span>
         . <span className="italic">My favorite part of programming</span> is the
         problem-solving aspect. I <span className="underline">love</span> the
         feeling of finally figuring out a solution to a problem. My core stack
         is{" "}
         <span className="font-medium">
-          JavaScript (ES6), TypeScript, React, Next.js, React Native
+          JavaScript, TypeScript, React and Next.js
         </span>
-        . I am also familiar with Node.js and MongoDB. I am always looking to
+        . I am also familiar with React Native, Node.js and
+        MongoDB. I am always looking to
         learn new technologies. I am currently looking for a{" "}
         <span className="font-medium">full-time position</span> as a front-end
         developer.

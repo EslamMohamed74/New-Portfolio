@@ -9,31 +9,13 @@ import { HiDownload } from "react-icons/hi";
 import { FaGithubSquare } from "react-icons/fa";
 import { useSectionInView } from "@/lib/hooks";
 import { useActiveSectionContext } from "@/context/active-section-context";
+import { getYearsOfExperience } from "@/lib/experience";
 
 export default function Intro() {
   const { ref } = useSectionInView("Home", 0.5);
   const { setActiveSection, setTimeOfLastClick } = useActiveSectionContext();
 
-  // Calculate years of experience dynamically starting from July 2020
-  const calculateExperience = (startYear: number, startMonth: number) => {
-    const startDate = new Date(startYear, startMonth, 1); // July 1, 2020
-    const currentDate = new Date();
-
-    let years = currentDate.getFullYear() - startDate.getFullYear();
-    const months = currentDate.getMonth() - startDate.getMonth();
-
-    // If we haven't reached the anniversary month this year, subtract 1
-    if (
-      months < 0 ||
-      (months === 0 && currentDate.getDate() < startDate.getDate())
-    ) {
-      years--;
-    }
-
-    return Math.max(years, 1); // Ensure at least 1 year is shown
-  };
-
-  const yearsOfExperience = calculateExperience(2020, 6); // July = month 6 (0-indexed)
+  const yearsOfExperience = getYearsOfExperience();
 
   return (
     <section
@@ -84,11 +66,11 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0 }}
       >
         <span className="font-bold">Hello, I'm Eslam.</span> I'm a{" "}
-        <span className="font-bold">front-end developer</span> with{" "}
+        <span className="font-bold">senior front-end developer</span> with{" "}
         <span className="font-bold">{yearsOfExperience} years</span> of
-        experience. I enjoy building{" "}
-        <span className="italic">sites & apps</span>. My focus is{" "}
-        <span className="underline">React (Next.js)</span>.
+        experience. I build{" "}
+        <span className="italic">dashboards and real-time web apps</span> with{" "}
+        <span className="underline">React, Next.js and TypeScript</span>.
       </motion.h1>
 
       <motion.div
@@ -101,7 +83,7 @@ export default function Intro() {
       >
         <Link
           href="#contact"
-          className="group bg-gray-900 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-950 active:scale-105 transition"
+          className="group bg-gray-900 text-white px-7 py-3 flex items-center gap-2 rounded-full focus:scale-110 hover:scale-110 hover:bg-gray-950 active:scale-105 transition"
           onClick={() => {
             setActiveSection("Contact");
             setTimeOfLastClick(Date.now());
@@ -112,7 +94,7 @@ export default function Intro() {
         </Link>
 
         <a
-          className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10"
+          className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10"
           href="/CV.pdf"
           download
         >
@@ -125,6 +107,7 @@ export default function Intro() {
             className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
             href="https://www.linkedin.com/in/eslam-mo-hussein/"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="My LinkedIn profile"
           >
             <BsLinkedin />
@@ -132,8 +115,9 @@ export default function Intro() {
 
           <a
             className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-            href="http://www.github.com/EslamMohamed74"
+            href="https://github.com/EslamMohamed74"
             target="_blank"
+            rel="noopener noreferrer"
             aria-label="My Github profile"
           >
             <FaGithubSquare />

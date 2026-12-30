@@ -23,18 +23,24 @@ export const sendEmail = async (formData: FormData) => {
     };
   }
 
-  let data;
   try {
-    data = await resend.emails.send({
+    const { error } = await resend.emails.send({
       from: "Contact Form <onboarding@resend.dev>",
       to: "eslam.mo.hussein@gmail.com",
       subject: "Message from contact form",
-      reply_to: senderEmail,
+      replyTo: senderEmail,
       react: React.createElement(ContactFormEmail, {
         message: message,
         senderEmail: senderEmail,
       }),
     });
+
+    // Resend returns API errors instead of throwing them
+    if (error) {
+      return {
+        error: getErrorMessage(error),
+      };
+    }
   } catch (error: unknown) {
     return {
       error: getErrorMessage(error),
@@ -42,6 +48,6 @@ export const sendEmail = async (formData: FormData) => {
   }
 
   return {
-    data,
+    error: null,
   };
-};
+};

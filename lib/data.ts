@@ -42,7 +42,7 @@ export const projectsData = [
   {
     title: "Blend",
     description:
-      "Company website for a delivery aggregation platform that unifies orders from multiple food delivery apps into one dashboard.",
+      "Marketing site, in English and Arabic, for a platform that brings orders from many food delivery apps into one screen. I also build the three dashboards behind it.",
     tags: ["Next.js", "Tailwind CSS", "i18n", "Shadcn/UI"],
     imageUrl: blendImg,
     link: "https://tryblend.net",
@@ -50,7 +50,7 @@ export const projectsData = [
   {
     title: "Odoo",
     description:
-      "A company website. that show the services and modules they can provide.",
+      "A bilingual company website that presents its services and the Odoo modules it can provide.",
     tags: ["React", "TypeScript", "Next.js", "Tailwind", "i18n"],
     imageUrl: odooImg,
     link: "https://odoo-orcin.vercel.app/en",
@@ -72,9 +72,9 @@ export const projectsData = [
   //   link: "https://ags.ae/en",
   // },
   {
-    title: "inteligencia",
+    title: "Inteligencia",
     description:
-      "Inteligencia.me specializes in innovative web and UI/UX design, emphasizing user experience and client-focused project management",
+      "Website for a web and UI/UX design studio, with scroll animations built in GSAP.",
     tags: ["React", "Next.js", "React Bootstrap", "GSAP"],
     imageUrl: inteligenciaImg,
     link: "https://inteligencia.me/",
@@ -90,15 +90,15 @@ export const projectsData = [
   {
     title: "Vocacy",
     description:
-      "Advancing talent development with engaging, tech-driven learning solutions for improved performance and resource optimization.",
+      "Website for a company that builds digital learning and talent development programs.",
     tags: ["React", "Next.js", "React Bootstrap", "AOS"],
     imageUrl: vocacyImg,
     link: "https://vocacy.co.uk/",
   },
   {
-    title: "React Instagram",
+    title: "Instagram clone",
     description:
-      "This web app, a clone of Instagram, allows users to create, read, update, delete posts, like, comment, and follow others.",
+      "A full-stack study project. Users can post, like, comment and follow each other.",
     tags: ["React", "Materialize CSS", "Node.js", "Express.js", "MongoDB"],
     imageUrl: instagramImg,
     link: "https://fullstack-instagram.onrender.com/login",
@@ -112,12 +112,12 @@ export const skillsData = [
   "TypeScript",
   "React",
   "Next.js",
-  "React native",
+  "React Native",
   "Redux",
   "Tailwind",
   "Shadcn/UI",
   "Bootstrap",
-  "Material ui",
+  "Material UI",
   "Framer Motion",
   "TanStack Query",
   "Git",
@@ -131,7 +131,7 @@ export const experiencesData = [
     title: "Senior Frontend Developer",
     location: "Blend · Full-time",
     description:
-      "Led frontend development for the company's main platform, building a corporate landing page and three specialized dashboards using Next.js, Tailwind CSS, Shadcn/UI, and TanStack Query. The system includes: an Admin Dashboard for overall management, a Restaurant/Cafe Owner Dashboard for product management and delivery app integration, and a Staff Dashboard for order processing and analytics.",
+      "I own the front end of three production dashboards: a cashier screen that shows orders from many delivery apps in real time, an owner portal for menus and sales across branches, and an internal admin dashboard. I also built the public website. Next.js, TypeScript, TanStack Query and Tailwind CSS.",
     icon: React.createElement(FaReact),
     date: "May 2024 - present",
   },
@@ -139,7 +139,7 @@ export const experiencesData = [
     title: "Senior Frontend Developer",
     location: "Blue Holding Company · Full-time",
     description:
-      "Developed interactive landing pages and portfolio websites for many companies with Next.js, Bootstrap, and Tailwind.",
+      "Built landing pages and company websites with Next.js, and the shared layer several project teams used: reusable components, form handling with React Hook Form and Yup, and data fetching with React Query.",
     icon: React.createElement(CgWorkAlt),
     date: "Nov 2022 - Apr 2024",
   },
@@ -147,7 +147,7 @@ export const experiencesData = [
     title: "Frontend Web Developer",
     location: "Fudex EBS · Part-time",
     description:
-      "Working on enhanced https://stock.qvm.parts/ with new features, redesigned pages and increase performance.",
+      "Added features and redesigned pages for stock.qvm.parts, an automotive parts inventory platform, using React, Redux and Material UI.",
     icon: React.createElement(CgWorkAlt),
     date: "Sep 2022 - Nov 2022",
   },
@@ -155,7 +155,7 @@ export const experiencesData = [
     title: "Frontend Web Developer",
     location: "Sphinx Publishing Company · Full-time",
     description:
-      "Lead online educational game development for children, transforming education in Kuwait, Egypt, Greece, and beyond. Craft interactive stories to enhance online learning. Achieved team leadership in 1.5 years.",
+      "Built educational games and interactive stories used by children in Kuwait, Egypt and Greece. Became team lead after a year and a half, leading five front-end developers.",
     icon: React.createElement(CgWorkAlt),
     date: "Jul 2020 - Nov 2022",
   },
@@ -163,7 +163,7 @@ export const experiencesData = [
     title: "Frontend Web Developer",
     location: "NatterSearch · Part-time",
     description:
-      "Developed a socializing service app connecting experienced engineers (Seniors) with Mid-level or Junior counterparts. Facilitated knowledge-sharing through online meetings using Agora.io",
+      "Built the front end of a mentorship platform that connects senior engineers with junior and mid-level developers through live video sessions, using React, Firebase and Agora.",
     icon: React.createElement(CgWorkAlt),
     date: "Jul 2021 - Mar 2022",
   },
